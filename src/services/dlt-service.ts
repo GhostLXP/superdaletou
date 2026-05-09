@@ -24,6 +24,10 @@ export class DltService {
     return this.repository.list(limit, offset);
   }
 
+  listByDateRange(startDate: string, endDate: string): LotteryDraw[] {
+    return this.repository.listByDateRange(startDate, endDate);
+  }
+
   async syncLatest(): Promise<{
     saved: boolean;
     draw: LotteryDraw;

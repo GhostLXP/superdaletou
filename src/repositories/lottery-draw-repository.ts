@@ -33,6 +33,8 @@ export class LotteryDrawRepository {
 
   private readonly listStatement;
 
+  private readonly listByDateRangeStatement;
+
   private readonly upsertStatement;
 
   constructor(private readonly database: DatabaseSync) {
@@ -55,6 +57,13 @@ export class LotteryDrawRepository {
       FROM lottery_draws
       ORDER BY draw_date DESC, issue DESC
       LIMIT ? OFFSET ?
+    `);
+
+    this.listByDateRangeStatement = this.database.prepare(`
+      SELECT *
+      FROM lottery_draws
+      WHERE draw_date >= ? AND draw_date <= ?
+      ORDER BY draw_date ASC, issue ASC
     `);
 
     this.upsertStatement = this.database.prepare(`
@@ -121,6 +130,11 @@ export class LotteryDrawRepository {
 
   list(limit: number, offset: number): LotteryDraw[] {
     const rows = this.listStatement.all(limit, offset) as Record<string, unknown>[];
+    return rows.map((row) => mapRow(row)).filter((row): row is LotteryDraw => row !== null);
+  }
+
+  listByDateRange(startDate: string, endDate: string): LotteryDraw[] {
+    const rows = this.listByDateRangeStatement.all(startDate, endDate) as Record<string, unknown>[];
     return rows.map((row) => mapRow(row)).filter((row): row is LotteryDraw => row !== null);
   }
 

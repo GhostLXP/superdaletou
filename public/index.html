@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>大乐透网页版模拟器</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <h1>大乐透网页版模拟器</h1>
+          <p>虚拟积分模拟投注，不提供购彩、提现或兑奖服务</p>
+        </div>
+        <div class="top-actions">
+          <div class="status-pill" id="serviceStatus">加载中</div>
+          <button class="ghost-button compact" type="button" id="logoutButton" hidden>退出</button>
+        </div>
+      </header>
+
+      <section class="panel auth-panel" id="authPanel">
+        <div class="section-heading">
+          <div>
+            <h2>登录或注册</h2>
+            <p>注册后获得 100 虚拟积分，每注基本投注消耗 2 积分</p>
+          </div>
+        </div>
+        <div class="auth-grid">
+          <label>
+            <span>用户名</span>
+            <input type="text" id="usernameInput" autocomplete="username" placeholder="3-24 位字母数字">
+          </label>
+          <label>
+            <span>密码</span>
+            <input type="password" id="passwordInput" autocomplete="current-password" placeholder="至少 6 位">
+          </label>
+          <div class="button-row auth-actions">
+            <button class="primary-button" type="button" id="loginButton">登录</button>
+            <button class="secondary-button" type="button" id="registerButton">注册</button>
+          </div>
+        </div>
+        <p class="message" id="authMessage"></p>
+      </section>
+
+      <section class="latest-strip" aria-label="账户和最新开奖" id="dashboard" hidden>
+        <div>
+          <span class="label">账户积分</span>
+          <strong id="balancePoints">--</strong>
+        </div>
+        <div>
+          <span class="label">下一期开奖</span>
+          <strong id="nextDrawDate">--</strong>
+        </div>
+        <div>
+          <span class="label">最新期号</span>
+          <strong id="latestIssue">--</strong>
+        </div>
+        <div>
+          <span class="label">开奖号码</span>
+          <strong id="latestNumbers">--</strong>
+        </div>
+      </section>
+
+      <div class="main-grid" id="mainGrid" hidden>
+        <section class="panel picker-panel" aria-labelledby="pickerTitle">
+          <div class="section-heading">
+            <div>
+              <h2 id="pickerTitle">选择号码</h2>
+              <p id="selectionSummary">前区 0/5，后区 0/2</p>
+            </div>
+            <div class="button-row">
+              <button class="secondary-button" type="button" id="randomButton">机选一注</button>
+              <button class="ghost-button" type="button" id="clearButton">清空</button>
+            </div>
+          </div>
+
+          <div class="number-section">
+            <div class="number-title">
+              <span>前区</span>
+              <small>选择 5 个</small>
+            </div>
+            <div class="number-grid front-grid" id="frontGrid"></div>
+          </div>
+
+          <div class="number-section">
+            <div class="number-title">
+              <span>后区</span>
+              <small>选择 2 个</small>
+            </div>
+            <div class="number-grid back-grid" id="backGrid"></div>
+          </div>
+
+          <div class="selected-line">
+            <span>已选</span>
+            <strong id="selectedTicket">--</strong>
+          </div>
+
+          <div class="bet-bar">
+            <div>
+              <span class="label">投注成本</span>
+              <strong>2 积分</strong>
+            </div>
+            <button class="primary-button" type="button" id="betButton" disabled>投注 2 积分</button>
+          </div>
+          <p class="message" id="betMessage"></p>
+        </section>
+
+        <section class="panel result-panel" aria-labelledby="betsTitle">
+          <div class="section-heading">
+            <div>
+              <h2 id="betsTitle">投注记录</h2>
+              <p>等待真实开奖同步后自动结算</p>
+            </div>
+            <button class="secondary-button" type="button" id="settleButton">同步结算</button>
+          </div>
+          <div class="bet-list" id="betList"></div>
+        </section>
+
+        <section class="panel backtest-panel" aria-labelledby="backtestTitle">
+          <div class="section-heading">
+            <div>
+              <h2 id="backtestTitle">历史回测</h2>
+              <p>不消耗积分，仅用于分析</p>
+            </div>
+          </div>
+          <div class="date-row">
+            <label>
+              <span>开始日期</span>
+              <input type="date" id="startDate">
+            </label>
+            <label>
+              <span>结束日期</span>
+              <input type="date" id="endDate">
+            </label>
+            <button class="primary-button" type="button" id="backtestButton" disabled>开始回测</button>
+          </div>
+          <div class="result-box" id="backtestResult">
+            <div class="empty-state">请选择号码并设置日期范围</div>
+          </div>
+        </section>
+      </div>
+
+      <section class="panel history-panel" id="historyPanel" aria-labelledby="historyTitle" hidden>
+        <div class="section-heading">
+          <div>
+            <h2 id="historyTitle">近期开奖</h2>
+            <p>最近 20 期</p>
+          </div>
+        </div>
+        <div class="history-list" id="historyList"></div>
+      </section>
+
+      <section class="panel history-panel" id="transactionsPanel" aria-labelledby="transactionsTitle" hidden>
+        <div class="section-heading">
+          <div>
+            <h2 id="transactionsTitle">积分流水</h2>
+            <p>注册、投注扣除和中奖入账</p>
+          </div>
+        </div>
+        <div class="history-list" id="transactionList"></div>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
