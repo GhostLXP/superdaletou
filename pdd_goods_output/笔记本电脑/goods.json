@@ -1,0 +1,42 @@
+[
+  {
+    "goods_id": "967300084593",
+    "goods_name": "[品牌直发]机械革命蛟龙16K 锐龙R7/4050独显游戏学生笔记本电脑",
+    "price_yuan": "5499.00",
+    "sales_text": "本店已拼10.3万+件",
+    "sales_lower_bound": 103000,
+    "image_url": "https://img.pddpic.com/mms-goods-image/2026-06-03/8b28254e-6ae5-47dc-9f77-35e8c3bc0269.jpeg.a.jpeg"
+  },
+  {
+    "goods_id": "497808875607",
+    "goods_name": "联想ThinkPad T14P Ultra9-185H 酷睿高端便携商务办公笔记本电脑",
+    "price_yuan": "7750.00",
+    "sales_text": "全店总售1.6万件",
+    "sales_lower_bound": 16000,
+    "image_url": "https://img.pddpic.com/mms-material-img/2024-04-23/5174cb0b-c4cb-41c6-a97b-2e43fb7c89a2.jpeg"
+  },
+  {
+    "goods_id": "969798695130",
+    "goods_name": "【华硕】天选7 Pro 酷睿U7-255HX 2.5K 300Hz 16英寸游戏本笔记本电脑",
+    "price_yuan": "10199.00",
+    "sales_text": "品牌热销5000万+件",
+    "sales_lower_bound": 50000000,
+    "image_url": "https://img.pddpic.com/mms-goods-image/2026-06-11/b4a293ea-c723-498e-925b-5349380a3742.jpeg.a.jpeg"
+  },
+  {
+    "goods_id": "969063312907",
+    "goods_name": "【联想】拯救者R9000P 锐龙9 8945HX RTX5060 家用电竞游戏笔记本电脑",
+    "price_yuan": "11899.00",
+    "sales_text": "本店已拼3.3万件",
+    "sales_lower_bound": 33000,
+    "image_url": "https://img.pddpic.com/mms-goods-image/2026-06-22/88ce6afa-bccd-47c3-a425-d2e92a80ef37.jpeg"
+  },
+  {
+    "goods_id": "969058439365",
+    "goods_name": "联想ThinkBook16+ 2025新款Ultra5-225H高性能轻薄办公笔记本电脑",
+    "price_yuan": "6799.00",
+    "sales_text": "品牌热销79.4万+件",
+    "sales_lower_bound": 794000,
+    "image_url": "https://img.pddpic.com/mms-goods-image/2026-05-08/155fa918-5654-4fb2-878a-d54c8a007230.jpeg.a.jpeg"
+  }
+]

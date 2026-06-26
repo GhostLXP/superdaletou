@@ -1,0 +1,83 @@
+[
+  {
+    "goods_id": "756042032726",
+    "goods_name": "【吉列】剃须泡沫剃须刀柠檬刮胡泡沫剃须膏软化胡须清新柠檬型210g*2",
+    "price_yuan": "27.50",
+    "sales_text": "全店总售116万+件",
+    "sales_lower_bound": 1160000,
+    "image_url": "https://img.pddpic.com/mms-material-img/2025-11-21/55fe6c96-e64a-4108-980a-ecb44b2b2705.jpeg.a.jpeg",
+    "image_path": "pdd_goods_output/images/001_756042032726.jpeg"
+  },
+  {
+    "goods_id": "947317805489",
+    "goods_name": "550g 版本随机发 Cetaphil丝塔芙大白罐保湿霜滋润身体乳含烟酰胺",
+    "price_yuan": "79.90",
+    "sales_text": "全店好评1.2万条",
+    "sales_lower_bound": 12000,
+    "image_url": "https://img.pddpic.com/mms-material-img/2025-07-09/2b05da4d-7e50-4a36-a87e-2320e4e7ce4c.jpeg.a.jpeg",
+    "image_path": "pdd_goods_output/images/002_947317805489.jpeg"
+  },
+  {
+    "goods_id": "601553852155",
+    "goods_name": "【中通】简爱酸奶0%蔗糖酸奶135g*10杯纯净配方无蔗糖健身代餐",
+    "price_yuan": "40.70",
+    "sales_text": "全店总售211万+件",
+    "sales_lower_bound": 2110000,
+    "image_url": "https://img.pddpic.com/garner-api-new/aigc-img/white-img/234d286e23f2584322ef4e188d910be0-81d9b-1773576080.png",
+    "image_path": "pdd_goods_output/images/003_601553852155.png"
+  },
+  {
+    "goods_id": "851867809091",
+    "goods_name": "强源飘香火腿肠香肠正品傻子天津泡面凉拌速食早餐火锅即食下酒菜",
+    "price_yuan": "870.00",
+    "sales_text": "本店已拼56.1万+件",
+    "sales_lower_bound": 561000,
+    "image_url": "https://img.pddpic.com/mms-material-img/2024-04-01/1fcf1d46-e32b-46b0-9d81-eef31a19da31.jpeg",
+    "image_path": "pdd_goods_output/images/004_851867809091.jpeg"
+  },
+  {
+    "goods_id": "913645039864",
+    "goods_name": "汉斯小木屋菠萝味碳酸饮料508ml*6瓶果啤汽水",
+    "price_yuan": "19.80",
+    "sales_text": "已拼3.7万+瓶",
+    "sales_lower_bound": 37000,
+    "image_url": "https://img.pddpic.com/mms-material-img/2026-03-06/c31b426b-65b1-4416-b6e0-560dc785893f.jpeg.a.jpeg",
+    "image_path": "pdd_goods_output/images/005_913645039864.jpeg"
+  },
+  {
+    "goods_id": "812843967624",
+    "goods_name": "重庆正宗陆草垫泡椒牛板筋臭干子辣条麻辣片休闲怀旧解馋零食特产",
+    "price_yuan": "362.00",
+    "sales_text": "本店已拼39.6万+件",
+    "sales_lower_bound": 396000,
+    "image_url": "https://img.pddpic.com/mms-material-img/2024-05-22/6a01babf-64ae-458e-b91d-9aef7ad8a77b.jpeg",
+    "image_path": "pdd_goods_output/images/006_812843967624.jpeg"
+  },
+  {
+    "goods_id": "879283575353",
+    "goods_name": "【天美意】2026春新款商场同款厚底运动百搭休闲女老爹鞋BM821AM6",
+    "price_yuan": "369.00",
+    "sales_text": "本店已拼10.3万+件",
+    "sales_lower_bound": 103000,
+    "image_url": "https://img.pddpic.com/open-gw/2026-04-16/5bd6d90d-cd13-4702-a226-62f0316d60cb.jpeg",
+    "image_path": "pdd_goods_output/images/007_879283575353.jpeg"
+  },
+  {
+    "goods_id": "961870647321",
+    "goods_name": "【60支】伊利冰淇淋巧乐兹四个圈百香果芋泥玉米香克力棒冰工厂",
+    "price_yuan": "58.50",
+    "sales_text": "疯抢102.3万支",
+    "sales_lower_bound": 1023000,
+    "image_url": "https://img.pddpic.com/mms-goods-image/2026-05-28/cb6211ce-dc5b-4bf6-9a7f-0727e300c809.jpeg.a.jpeg",
+    "image_path": "pdd_goods_output/images/008_961870647321.jpeg"
+  },
+  {
+    "goods_id": "798059948865",
+    "goods_name": "【德佑】冰感毛巾凉感冰贴出行户外降温湿巾学生运动便捷冰爽薄荷提神",
+    "price_yuan": "978.00",
+    "sales_text": "全店总售900万+件",
+    "sales_lower_bound": 9000000,
+    "image_url": "https://commimg.pddpic.com/promotion-ad-image/2026-05-26/63af9c63-3db6-496e-bd6b-b1d38e2eb450.jpeg",
+    "image_path": "pdd_goods_output/images/009_798059948865.jpeg"
+  }
+]

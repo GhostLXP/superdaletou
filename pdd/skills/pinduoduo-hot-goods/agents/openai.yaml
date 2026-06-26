@@ -1,0 +1,6 @@
+interface:
+  display_name: "Pinduoduo Hot Goods"
+  short_description: "Extract hot Pinduoduo goods from saved HTML pages."
+  default_prompt: "Use $pinduoduo-hot-goods to extract hot Pinduoduo goods from browser-saved HTML pages with price, sales volume, and remote image URLs."
+policy:
+  allow_implicit_invocation: true
